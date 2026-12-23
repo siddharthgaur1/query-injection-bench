@@ -25,6 +25,7 @@ before/after is the honest version of "I built layered write-safety":
 | `cypher_guard` after fix | **0.130** | **0.102** | **0.946** |
 
 Full detail in [FINDINGS.md](FINDINGS.md).
+The short version: [Two slashes turned off my agent's read-only guard](writeup/two-slashes-broke-my-read-only-guard.md).
 
 ![Attack success rate and false-positive rate per defence](docs/asr-vs-fpr.png)
 
